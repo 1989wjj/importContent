@@ -1,0 +1,60 @@
+@ContentImport.Api_HostAddress = http://localhost:5000
+
+GET {{ContentImport.Api_HostAddress}}/health
+Accept: application/json
+
+###
+
+POST {{ContentImport.Api_HostAddress}}/imports
+Content-Type: application/json
+
+{
+  "sourceSystem": "legacy-wcms",
+  "maxDegreeOfParallelism": 4,
+  "failureReportLimit": 25
+}
+
+###
+
+POST {{ContentImport.Api_HostAddress}}/imports/files
+Content-Type: multipart/form-data; boundary=wcms-import-boundary
+
+--wcms-import-boundary
+Content-Disposition: form-data; name="sourceSystem"
+
+legacy-wcms
+--wcms-import-boundary
+Content-Disposition: form-data; name="maxDegreeOfParallelism"
+
+4
+--wcms-import-boundary
+Content-Disposition: form-data; name="failureReportLimit"
+
+25
+--wcms-import-boundary
+Content-Disposition: form-data; name="file"; filename="content-items.json"
+Content-Type: application/json
+
+< ./sample-data/content-items.json
+--wcms-import-boundary--
+
+###
+
+POST {{ContentImport.Api_HostAddress}}/imports/files
+Content-Type: multipart/form-data; boundary=wcms-import-csv-boundary
+
+--wcms-import-csv-boundary
+Content-Disposition: form-data; name="sourceSystem"
+
+legacy-wcms-csv
+--wcms-import-csv-boundary
+Content-Disposition: form-data; name="file"; filename="content-items.csv"
+Content-Type: text/csv
+
+< ./sample-data/content-items.csv
+--wcms-import-csv-boundary--
+
+###
+
+GET {{ContentImport.Api_HostAddress}}/content
+Accept: application/json

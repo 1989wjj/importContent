@@ -1,0 +1,62 @@
+[
+  {
+    "externalId": "legacy-1001",
+    "contentType": "Article",
+    "title": "Welcome to the new platform",
+    "body": "A migrated article body from the legacy WCMS.",
+    "slug": "welcome-new-platform",
+    "sourceUri": "https://legacy.example.test/articles/1001",
+    "metadata": {
+      "author": "Editorial",
+      "language": "en"
+    }
+  },
+  {
+    "externalId": "legacy-1002",
+    "contentType": "Article",
+    "title": "Customer support opening hours",
+    "body": "Support hours and contact information imported from the old system.",
+    "slug": "support-opening-hours",
+    "sourceUri": "https://legacy.example.test/articles/1002",
+    "metadata": {
+      "author": "Operations",
+      "language": "en"
+    }
+  },
+  {
+    "externalId": "legacy-2001",
+    "contentType": "LandingPage",
+    "title": "Spring campaign",
+    "body": "Campaign landing page content with reusable modules.",
+    "slug": "spring-campaign",
+    "sourceUri": "https://legacy.example.test/pages/2001",
+    "metadata": {
+      "campaign": "spring",
+      "language": "en"
+    }
+  },
+  {
+    "externalId": "legacy-3001",
+    "contentType": "ProductPage",
+    "title": "Starter subscription",
+    "body": "Product copy, feature list, and pricing callouts.",
+    "slug": "starter-subscription",
+    "sourceUri": "https://legacy.example.test/products/3001",
+    "metadata": {
+      "sku": "starter",
+      "language": "en"
+    }
+  },
+  {
+    "externalId": "legacy-4001",
+    "contentType": "Faq",
+    "title": "How imports are processed",
+    "body": "Frequently asked question content migrated from the current WCMS.",
+    "slug": "how-imports-are-processed",
+    "sourceUri": "https://legacy.example.test/faqs/4001",
+    "metadata": {
+      "category": "Migration",
+      "language": "en"
+    }
+  }
+]

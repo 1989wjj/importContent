@@ -1,0 +1,3 @@
+externalId,contentType,title,body,slug,sourceUri,metadata.locale,metadata.channel
+csv-1,Article,CSV imported article,Imported from a CSV export.,csv-imported-article,https://legacy.example.test/csv-1,en,web
+csv-2,LandingPage,CSV imported page,Imported from a tabular export.,csv-imported-page,https://legacy.example.test/csv-2,en,campaign

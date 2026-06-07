@@ -1,0 +1,10 @@
+@ContentImport.ReceiverDashboard_HostAddress = http://localhost:5001
+
+GET {{ContentImport.ReceiverDashboard_HostAddress}}/health
+Accept: application/json
+
+###
+
+GET {{ContentImport.ReceiverDashboard_HostAddress}}/api/performance
+Accept: application/json
+Accept: application/json

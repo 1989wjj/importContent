@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+.vscode/
+.appdata/
+.dotnet_home/
+.nuget/
+.tmp/
+TestResults/
+App_Data/
+*.db
+*.db-shm
+*.db-wal
+*.user
+*.suo
